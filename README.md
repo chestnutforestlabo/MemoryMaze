@@ -12,29 +12,15 @@ Visual Language Navigation (VLN) powered robots have the potential to guide blin
 
 ## 🛠 Setup and Installation
 
-### 1. Set API Key
-
-Before running the experiments, ensure your OpenAI API key is exported to your environment:
-
-```bash
-export OPENAI_API_KEY='your_api_key_here'
-```
-
-### 2. Install Dependencies
-
 This project uses Poetry for dependency management. Install the required packages by running:
 
 ```bash
 poetry install
 ```
 
----
-
 ## 📊 MMaze Dataset
 
 The dataset is in `data/memorymaze.csv`.
-
----
 
 ## 🎮 MemoryMaze Environment
 
