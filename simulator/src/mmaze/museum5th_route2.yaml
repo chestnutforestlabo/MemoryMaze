@@ -1,0 +1,56 @@
+# intersection contains the following:
+#   - name: name of the intersection
+#   - coordinates: coordinates of the four corners of the intersection (x, y), starting from the top left corner and going reverse clockwise
+#   - directions_degree: directions_degree of the ways that intersect at the intersection (angle), from the world coordinate system, 0 is -y, 90 is x, 180 is y, 270 is -x
+#   - in_coord: list of 2 coordinates (x, y) that are the entrance to the intersection, starting from the top left corner and going clockwise
+#   - out_coord: list of 2 coordinates (x, y) that are the exit to the intersection, starting from the top left corner and going clockwise
+
+- name: 1
+  coordinates: [[500, -900], [500, -1100], [0, -900], [0, -1100]]
+  directions_degree: [180]
+  in_coord: [[500, -900], [500, -1100]]
+  out_coord: [[0, -900], [0, -1100]]
+  memo: "Entrance point, near the rocket engine"
+- name: 2
+  coordinates: [[-470, -1100], [-470, -900], [-650, -1100], [-650, -900]]
+  directions_degree: [0, 270, 180]
+  in_coord: [[-470, -1100], [-470, -900]]
+  out_coord: [[-470, -1100], [-650, -1100]]
+  memo: "First turn, after the rocket engine"
+- name: 3
+  coordinates: [[-650, -2220], [-470, -2220], [-650, -2380], [-470, -2380]]
+  directions_degree: [90, 0, 180]
+  in_coord: [[-650, -2220], [-470, -2220]]
+  out_coord: [[-650, -2220], [-650, -2380]]
+  memo: "Second turn, near the wall"
+- name: 4
+  coordinates: [[-2750, -2380], [-2750, -2220], [-2960, -2380], [-2960, -2220]]
+  directions_degree: [0, 180, 270]
+  in_coord: [[-2750, -2380], [-2750, -2220]]
+  out_coord: [[-2960, -2380], [-2960, -2220]]
+  memo: "Goal, near the toilet"
+- name: 5
+  coordinates: [[-660, -1100], [-660, -900], [-650, -1100], [-650, -900]]
+  directions_degree: [0, 180]
+  in_coord: [[-660, -1100], [-660, -900]]
+  out_coord: [[-650, -1100], [-650, -900]]
+  isolated: true
+  memo: "2nd route, First turn, after the rocket engine"
+- name: 6
+  coordinates: [[-4000, -1100], [-4000, -900], [-4100, -1100], [-4100, -900]]
+  directions_degree: [0, 90, 270]
+  in_coord: [[-4000, -1100], [-4000, -900]]
+  out_coord: [[-4000, -1100], [-4100, -1100]]
+  memo: "2nd route, near the ISS"
+- name: 7
+  coordinates: [[-4000, -2220], [-4000, -2380], [-4100, -2220], [-4100, -2380]]
+  directions_degree: [0, 90]
+  in_coord: [[-4000, -2220], [-4100, -2220]]
+  out_coord: [[-4000, -2220], [-4000, -2380]]
+  memo: "2nd route, between the ISS and the wall"
+- name: 8
+  coordinates: [[-2980, -2380], [-2980, -2220], [-2960, -2380], [-2960, -2220]]
+  directions_degree: [0, 180]
+  in_coord: [[-2980, -2380], [-2980, -2220]]
+  out_coord: [[-2960, -2380], [-2960, -2220]]
+  memo: "2nd route, near the Goal, near the toilet"

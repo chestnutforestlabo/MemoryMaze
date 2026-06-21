@@ -1,0 +1,68 @@
+# intersection contains the following:
+#   - name: name of the intersection
+#   - coordinates: coordinates of the four corners of the intersection (x, y), starting from the top left corner and going reverse clockwise
+#   - directions_degree: directions_degree of the ways that intersect at the intersection (angle), from the world coordinate system, 0 is -y, 90 is x, 180 is y, 270 is -x
+#   - in_coord: list of 2 coordinates (x, y) that are the entrance to the intersection, starting from the top left corner and going clockwise
+#   - out_coord: list of 2 coordinates (x, y) that are the exit to the intersection, starting from the top left corner and going clockwise
+
+- name: 1
+  coordinates: [[4820, -7400], [4820, -7500], [4500, -7500], [4500, -7400]]
+  directions_degree: [180]
+  in_coord: [[4820, -7400], [4820, -7500]]
+  out_coord: [[4500, -7400], [4500, -7500]]
+  memo: "Entrance point"
+- name: 2
+  coordinates: [[4360, -7400], [4360, -7500], [4220, -7500], [4220, -7400]]
+  directions_degree: [90, 0, 270]
+  in_coord: [[4360, -7400], [4360, -7500]]
+  out_coord: [[4360, -7400], [4220, -7400]]
+  memo: "First turn, in front of the vending machine"
+- name: 3
+  coordinates: [[4360, -3100], [4360, -3230], [4220, -3230], [4220, -3100]]
+  directions_degree: [90, 180]
+  in_coord: [[4360, -3230], [4220, -3230]]
+  out_coord: [[4220, -3230], [4220, -3100]]
+  memo: "Second turn, into the lounge"
+- name: 4
+  coordinates: [[2370, -3100], [2370, -3230], [2130, -3230], [2130, -3100]]
+  directions_degree: [0, 90, 270]
+  in_coord: [[2370, -3100], [2370, -3230]]
+  out_coord: [[2370, -3100], [2130, -3100]]
+  memo: "Third turn, out of the lounge"
+- name: 5
+  coordinates: [[2370, -2150], [2370, -2490], [2130, -2490], [2130, -2150]]
+  directions_degree: [180, 90, 270]
+  in_coord: [[2370, -2490], [2130, -2490]]
+  out_coord: [[2130, -2490], [2130, -2150]]
+  memo: "Fourth turn, into the lobby"
+- name: 6
+  coordinates: [[2000, -2150], [2000, -2490], [1700, -2490], [1700, -2150]]
+  directions_degree: [180]
+  in_coord: [[2000, -2150], [2000, -2490]]
+  out_coord: [[1700, -2490], [1700, -2150]]
+  memo: "End point"
+- name: 7
+  coordinates: [[4360, -7520], [4360, -7500], [4220, -7500], [4220, -7520]]
+  directions_degree: [90, 270]
+  in_coord: [[4360, -7500], [4220, -7500]]
+  out_coord: [[4360, -7520], [4220, -7520]]
+  isolated: true
+  memo: "2nd route, First turn, in front of the vending machine"
+- name: 8
+  coordinates: [[4220, -7990], [4220, -8180], [4360, -7990], [4360, -8180]]
+  directions_degree: [90, 180]
+  in_coord: [[4220, -7990], [4360, -7990]]
+  out_coord: [[4220, -7990], [4220, -8180]]
+  memo: "2nd route, Second turn, into the long corridor (between Saturn room and Jupiter room)"
+- name: 9
+  coordinates: [[2370, -7990], [2370, -8180], [2130, -7990], [2130, -8180]]
+  directions_degree: [0, 90]
+  in_coord: [[2370, -7990], [2370, -8180]]
+  out_coord: [[2370, -7990], [2130, -7990]]
+  memo: "2nd route, Third turn, into the long corridor (between hall and kitchen)"
+- name: 10
+  coordinates: [[2370, -3410], [2370, -3230], [2130, -3230], [2130, -3410]]
+  directions_degree: [90, 270]
+  in_coord: [[2370, -3410], [2130, -3410]]
+  out_coord: [[2370, -3230], [2130, -3230]]
+  memo: "2nd route, in front of the lounge"

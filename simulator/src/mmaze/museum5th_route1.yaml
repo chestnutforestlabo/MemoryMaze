@@ -1,0 +1,60 @@
+# intersection contains the following:
+#   - name: name of the intersection
+#   - coordinates: coordinates of the four corners of the intersection (x, y), starting from the top left corner and going reverse clockwise
+#   - directions_degree: directions_degree of the ways that intersect at the intersection (angle), from the world coordinate system, 0 is -y, 90 is x, 180 is y, 270 is -x
+#   - in_coord: list of 2 coordinates (x, y) that are the entrance to the intersection, starting from the top left corner and going clockwise
+#   - out_coord: list of 2 coordinates (x, y) that are the exit to the intersection, starting from the top left corner and going clockwise
+
+- name: 1
+  coordinates: [[-3500, 200], [-4000, 200], [-4000, 400], [-3500, 400]]
+  directions_degree: [270]
+  in_coord: [[-4000, 400], [-3500, 400]]
+  out_coord: [[-3500, 200], [-4000, 200]]
+  memo: "Entrance point"
+- name: 2
+  coordinates: [[-3500, -670], [-3500, -1070], [-4000, -1070], [-4000, -670]]
+  directions_degree: [90, 0]
+  in_coord: [[-3500, -670], [-4000, -670]]
+  out_coord: [[-3500, -670], [-3500, -1070]]
+  memo: "First turn, in front of the ISS"
+- name: 3
+  coordinates: [[-185, -670], [-580, -670], [-580, -1070], [-185, -1070]]
+  directions_degree: [90, 180]
+  in_coord: [[-580, -670], [-580, -1070]]
+  out_coord: [[-185, -670], [-580, -670]]
+  memo: "Second turn, in front of the rocket engine"
+- name: 4
+  coordinates: [[-185, 200], [-185, 400], [-580, 400], [-580, 200]]
+  directions_degree: [270, 0, 180]
+  in_coord: [[-185, 200], [-580, 200]]
+  out_coord: [[-185, 200], [-185, 400]]
+  memo: "Third turn, near the pura-kura dome"
+- name: 5
+  coordinates: [[620, 400], [835, 400], [835, 200], [620, 200]]
+  directions_degree: [180, 90]
+  in_coord: [[620, 400], [620, 200]]
+  out_coord: [[620, 400], [835, 400]]
+  memo: "Fourth turn, near the exit"
+- name: 6
+  coordinates: [[620, 500], [835, 500], [835, 700], [620, 700]]
+  directions_degree: [270]
+  in_coord: [[620, 500], [835, 500]]
+  out_coord: [[620, 700], [835, 700]]
+  memo: "Exit point"
+
+
+# - name: 2
+#   coordinates: [[570, 400], [570, 200], [-185, 200], [-185, 400]]
+#   directions_degree: [0, 180]
+#   in_coord: [[570, 400], [570, 200]]
+#   out_coord: [[-185, 200], [-185, 400]]
+# - name: 4
+#   coordinates: [[-185, 200], [-580, 200], [-185, -670], [-580, -670]]
+#   directions_degree: [90, 270]
+#   in_coord: [[-185, 200], [-580, 200]]
+#   out_coord: [[-185, -670], [-580, -670]]
+# - name: 6
+#   coordinates: [[-580, -670], [-580, -1070], [-3500, -1070], [-3500, -670]]
+#   directions_degree: [0, 180]
+#   in_coord: [[-580, -670], [-580, -1070]]
+#   out_coord: [[-3500, -670], [-3500, -1070]]

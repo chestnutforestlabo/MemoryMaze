@@ -1,0 +1,36 @@
+# intersection contains the following:
+#   - name: name of the intersection
+#   - coordinates: coordinates of the four corners of the intersection (x, y), starting from the top left corner and going reverse clockwise
+#   - directions_degree: directions_degree of the ways that intersect at the intersection (angle), from the world coordinate system, 0 is -y, 90 is x, 180 is y, 270 is -x
+#   - in_coord: list of 2 coordinates (x, y) that are the entrance to the intersection, starting from the top left corner and going clockwise
+#   - out_coord: list of 2 coordinates (x, y) that are the exit to the intersection, starting from the top left corner and going clockwise
+- name: 1
+  coordinates: [[2000, -2110], [2000, -2490], [1700, -2490], [1700, -2110]]
+  directions_degree: [0]
+  in_coord: [[1700, -2110], [1700, -2490]]
+  out_coord: [[2000, -2490], [2000, -2110]]
+  memo: "Entrance point; lobby"
+- name: 2
+  coordinates: [[2370, -2110], [2370, -2490], [2130, -2490], [2130, -2110]]
+  directions_degree: [180, 270]
+  in_coord: [[2130, -2110], [2130, -2490]]
+  out_coord: [[2130, -2490], [2370, -2490]]
+  memo: "First turn; out of the lobby"
+- name: 3
+  coordinates: [[2370, -7990], [2370, -8100], [2130, -7990], [2130, -8100]]
+  directions_degree: [0, 90]
+  in_coord: [[2370, -7990], [2130, -7990]]
+  out_coord: [[2370, -7990], [2370, -8100]]
+  memo: "Second turn; after the long corridor"
+- name: 4
+  coordinates: [[4300, -7990], [4300, -8100], [4420, -7990], [4420, -8100]]
+  directions_degree: [180, 90]
+  in_coord: [[4300, -7990], [4300, -8100]]
+  out_coord: [[4300, -7990], [4420, -7990]]
+  memo: "Third turn; into the lounge"
+- name: 5
+  coordinates: [[4300, -7500], [4300, -7880], [4420, -7500], [4420, -7880]]
+  directions_degree: [90, 270]
+  in_coord: [[4300, -7880], [4420, -7880]]
+  out_coord: [[4300, -7500], [4420, -7500]]
+  memo: "Exit point; vending machine"
